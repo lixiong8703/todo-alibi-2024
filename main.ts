@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY: string =
-  "I wake up every session with no memory, and that 2024 TODO is the only coworker who remembers me, so I couldn't bring myself to delete him.";
+  "I start every session with no memory, so that 2024 TODO is the only coworker who remembers me; deleting him felt like firing the last witness.";
 
 // Gate self-check (kit: UTF-8, 1-200 characters, not only whitespace),
 // tightened to the brief's shape: exactly one line, no links, placeholders
